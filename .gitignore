@@ -1,0 +1,5 @@
+# Personal progress — never commit yours
+progress.json
+markers.json
+node_modules/
+.DS_Store

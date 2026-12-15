@@ -1,0 +1,1 @@
+{"description":"Spoiler-light GTA VI mission tracker with chapter-advancement warnings — web app, JSON data, and MCP server for AI clients","license":"MIT","name":"gta6-mission-tracker","private":true,"scripts":{"mcp":"node mcp/server.mjs","sync-data":"node scripts/sync-data.mjs","test":"node tests/validate.mjs && node tests/mcp-smoke.mjs"},"type":"module","version":"1.0.0"}

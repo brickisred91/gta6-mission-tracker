@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Mission Tracker</title>
+<meta name="description" content="Spoiler-light GTA VI story tracker: missions done / still to do, and warnings before chapter advancement.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>GTA 6 Mission Tracker</h1>
+  <p class="sub">Spoiler-light: mission names and mechanical warnings only. No plot, no endings.</p>
+  <div id="summary" class="summary" aria-live="polite"></div>
+  <div id="gate-banner" class="banner" hidden></div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="next" aria-selected="true">Next Up</button>
+    <button role="tab" data-tab="missions" aria-selected="false">Missions</button>
+    <button role="tab" data-tab="warnings" aria-selected="false">Warnings</button>
+    <button role="tab" data-tab="photos" aria-selected="false">Photos / Map</button>
+  </nav>
+</header>
+
+<main>
+  <section id="tab-next" role="tabpanel">
+    <div id="next-up"></div>
+    <details>
+      <summary>Set your place / import / export</summary>
+      <p class="hint">Pick the last mission you finished and everything up to it is marked done.
+      Progress is stored only in this browser (localStorage). Export it as JSON to use with an AI client or the MCP server.</p>
+      <label>Last mission finished
+        <select id="bulk-select"></select>
+      </label>
+      <button id="bulk-apply">Mark everything up to here done</button>
+      <div class="row">
+        <button id="export">Export progress JSON</button>
+        <label class="file-btn">Import progress JSON
+          <input id="import" type="file" accept="application/json,.json" hidden>
+        </label>
+        <button id="reset" class="danger">Reset to 0%</button>
+      </div>
+      <p id="io-msg" class="hint" aria-live="polite"></p>
+    </details>
+  </section>
+
+  <section id="tab-missions" role="tabpanel" hidden>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Search missions…" aria-label="Search missions">
+      <select id="filter-chapter" aria-label="Filter by chapter">
+        <option value="">All chapters</option>
+      </select>
+      <select id="filter-status" aria-label="Filter by status">
+        <option value="">Done + to do</option>
+        <option value="todo">Still to do</option>
+        <option value="done">Done</option>
+        <option value="gate">Gates / warnings</option>
+        <option value="optional">Optional + story tasks</option>
+      </select>
+    </div>
+    <div id="mission-list"></div>
+  </section>
+
+  <section id="tab-warnings" role="tabpanel" hidden>
+    <p class="hint">Checklists are saved in this browser. There is no mission replay — a manual save in its own slot before each gate is the only way back.</p>
+    <div id="warning-list"></div>
+  </section>
+  <section id="tab-photos" role="tabpanel" hidden>
+    <p class="hint">Photos are stored only in this browser (IndexedDB, downscaled on upload) — nothing is uploaded anywhere.
+    The app does not OCR your photo: read the numbers off it and type them in, then confirm before anything is applied.
+    Or hand the photo to your AI client and import the progress/markers JSON it writes (see README).</p>
+
+    <details class="card" open>
+      <summary>Progress photo</summary>
+      <label class="file-btn">Upload progress / save-screen photo
+        <input id="progress-photo" type="file" accept="image/*" hidden></label>
+      <img id="progress-preview" class="photo" alt="Your uploaded progress photo" hidden>
+      <div class="grid">
+        <label>Game % <input id="pf-percent" type="number" min="0" max="100" step="0.1" placeholder="e.g. 18"></label>
+        <label>Last completed mission <select id="pf-mission"></select></label>
+        <label>BuckMe checking $ <input id="pf-checking" type="number" min="0" placeholder="e.g. 4200"></label>
+        <label>Cash $ <input id="pf-cash" type="number" min="0" placeholder="e.g. 0"></label>
+        <label>Save date <input id="pf-date" type="date"></label>
+      </div>
+      <div class="row">
+        <button id="pf-apply">Review &amp; apply…</button>
+        <span id="pf-msg" class="hint" aria-live="polite"></span>
+      </div>
+      <h3>Progress history</h3>
+      <div id="history-list"><p class="hint">No entries yet. Applying a progress photo adds one.</p></div>
+    </details>
+
+    <details class="card" open>
+      <summary>Map photo &amp; markers</summary>
+      <label class="file-btn">Upload map photo
+        <input id="map-photo" type="file" accept="image/*" hidden></label>
+      <p class="hint">Tap/click the map photo to drop a pin, then name it below. Coordinates are stored normalized (0–1000).</p>
+      <div id="map-wrap" class="map-wrap" hidden>
+        <img id="map-preview" class="photo" alt="Your uploaded map photo">
+        <div id="pins"></div>
+      </div>
+      <div class="grid">
+        <label>Pin type <select id="mk-type">
+          <option>Story mission</option><option>Side job</option><option>Shop</option>
+          <option>Garage</option><option>Safehouse</option><option>Collectible</option><option>Other</option>
+        </select></label>
+        <label>Name / note <input id="mk-name" type="text" placeholder="e.g. Shirley's house"></label>
+        <label>Linked mission (optional) <select id="mk-mission"></select></label>
+        <label>Show <select id="mk-filter"><option value="">All pin types</option></select></label>
+      </div>
+      <div class="row">
+        <button id="mk-save">Save pin</button>
+        <button id="mk-cancel" hidden>Cancel edit</button>
+        <span id="mk-msg" class="hint" aria-live="polite"></span>
+      </div>
+      <div id="marker-list"></div>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <p>Unofficial fan project. Not affiliated with Rockstar Games or Take-Two Interactive.
+  Mission data: see <a href="SOURCES.md">SOURCES.md</a>. Counts follow the 91-main-mission basis explained there.</p>
+</footer>
+
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

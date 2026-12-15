@@ -1,0 +1,31 @@
+# GTA 6 Mission Tracker
+
+> Spoiler-light Grand Theft Auto VI story tracker: missions done / still to do,
+> per-chapter progress, best-way tips, and warnings before chapter advancement
+> (points of no return, missables, money/save checklists). Static web app +
+> JSON data + dependency-free MCP server, designed to be opened by AI clients.
+> Everyone starts at 0%. Mission names and mechanical warnings only — no plot,
+> no endings. Unofficial fan project, not affiliated with Rockstar/Take-Two.
+
+## Key files
+
+- [AGENTS.md](AGENTS.md): instructions for AI clients — repo map, spoiler
+  rules, how to answer "what next / what will I miss", photo workflow
+  (confirm before apply), data-update and testing rules.
+- [data/missions.json](data/missions.json): 91 main missions (5 chapters:
+  22/11/26/25/7) plus optional/story-task entries flagged countsAsMain=false;
+  each with id, name, chapter, order, character, gate, notes, best_way tips.
+- [data/warnings.json](data/warnings.json): 6 chapter gates with trigger,
+  lost/kept, pre-flight checklist, missables with deadlines, disagreements.
+- [docs/best-way-to-play.md](docs/best-way-to-play.md): save-slot discipline,
+  money routine, pacing, progress-photo routine, example AI prompts.
+- [docs/progress-format.md](docs/progress-format.md): progress.json and
+  markers.json schemas (done[], checklist, history, markers with normalized
+  0-1000 coordinates).
+- [mcp/server.mjs](mcp/server.mjs): MCP server (Node, stdio, zero deps).
+  Tools: list_missions, get_warnings, next_up, mark_done, mark_undone,
+  get_progress_history, list_markers, add_marker.
+- [index.html](index.html): web app (Next Up / Missions / Warnings /
+  Photos-Map tabs; localStorage + IndexedDB only, photos never leave browser).
+- [SOURCES.md](SOURCES.md): guide sources, count basis, known disagreements.
+- [README.md](README.md): human quick start, AI-client and MCP setup.

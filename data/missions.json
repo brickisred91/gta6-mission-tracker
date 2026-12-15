@@ -1,0 +1,1734 @@
+{
+  "schemaVersion": 1,
+  "game": "Grand Theft Auto VI",
+  "updated": "2026-12-15",
+  "countBasis": "91 main story missions (22/11/26/25/7 by chapter, Prologue counts as Chapter 1 mission 1), the count reported by PC Gamer, Game Rant, Dexerto, GamesFuze and Red Bull. Optional story missions and short story tasks are included with countsAsMain=false, which is why other guides report 93, 94, 101, 109 or 122. See SOURCES.md.",
+  "spoilerPolicy": "Mission names and mechanical warnings only. No plot summaries, no endings.",
+  "chapters": [
+    {
+      "number": 1,
+      "name": "Just Like Paradise",
+      "setting": "Leonida Keys",
+      "mainMissions": 22
+    },
+    {
+      "number": 2,
+      "name": "Paradise Lost",
+      "setting": "Port Gellhorn",
+      "mainMissions": 11
+    },
+    {
+      "number": 3,
+      "name": "Tits, Ass, Drug Money",
+      "setting": "Vice City",
+      "mainMissions": 26
+    },
+    {
+      "number": 4,
+      "name": "Vice City, Baby",
+      "setting": "Vice City",
+      "mainMissions": 25
+    },
+    {
+      "number": 5,
+      "name": "Top of the World, Ma",
+      "setting": "Vice City and Leonida",
+      "mainMissions": 7
+    }
+  ],
+  "missions": [
+    {
+      "id": "prologue",
+      "name": "Prologue",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 1,
+      "mainOrder": 1,
+      "chapterOrder": 1,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "This is an introduction sequence — follow the prompts; there is nothing to prepare or miss that guides flag.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "gone-fishing",
+      "name": "Gone Fishing",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 2,
+      "mainOrder": 2,
+      "chapterOrder": 2,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Grab the cash in the red-and-white trailer before boarding the seaplane (one-time pickup).",
+        "Afterwards, Paradise Taxi becomes available for fast travel around the Keys.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "gear-up",
+      "name": "Gear Up",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 3,
+      "mainOrder": 3,
+      "chapterOrder": 3,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Early Chapter 1 missions (Gear Up, Just a Scratch, Lab Fees, Unwanted Attention, Pipework) can be done in the order you pick them up — order among them does not matter.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "just-a-scratch",
+      "name": "Just a Scratch",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 4,
+      "mainOrder": 4,
+      "chapterOrder": 4,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Flexible-order early mission; do it whenever you pick it up.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "lab-fees",
+      "name": "Lab Fees",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 5,
+      "mainOrder": 5,
+      "chapterOrder": 5,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Flexible-order early mission; do it whenever you pick it up.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "unwanted-attention",
+      "name": "Unwanted Attention",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 6,
+      "mainOrder": 6,
+      "chapterOrder": 6,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Flexible-order early mission. Brian's money ends up at Hamlet's police impound — guides show retrieving the impound car with WAiNK and releasing the tow hook.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "pipework",
+      "name": "Pipework",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 7,
+      "mainOrder": 7,
+      "chapterOrder": 7,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Mandy's cigar box, thrown onto her lawn during this mission, may only be available in Chapter 1 — pick it up if you collect.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "hey-arnold",
+      "name": "Hey Arnold!",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 8,
+      "mainOrder": 8,
+      "chapterOrder": 8,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "island-dreams",
+      "name": "Island Dreams",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 9,
+      "mainOrder": 9,
+      "chapterOrder": 9,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Unlocks scuba diving jobs for Kenton; side dives are a Chapter 1 money source before the chapter gate.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "feng-shui",
+      "name": "Feng Shui",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 10,
+      "mainOrder": 10,
+      "chapterOrder": 10,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "coming-home",
+      "name": "Coming Home",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 11,
+      "mainOrder": 11,
+      "chapterOrder": 11,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Before this, finish Jason's house repairs and Lucia's homecoming errands (including the $475 necklace at The Siren's Chest) — guides flag them as closing here.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "buck-me",
+      "name": "Buck Me",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 12,
+      "mainOrder": 12,
+      "chapterOrder": 12,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Opens your BuckMe account. Deposit cash at ATMs into checking, then use Buck Yourself to move money into Family Savings — savings is the only money that survives Chapter 1.",
+        "Start building toward the $5,000 Family Savings goal now, not at the gate.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "clean-up-after-donnie",
+      "name": "Clean Up After Donnie",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 13,
+      "mainOrder": 13,
+      "chapterOrder": 13,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "down-to-earth",
+      "name": "Down to Earth",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 14,
+      "mainOrder": 14,
+      "chapterOrder": 14,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "After this, meditate with Lucia on the balcony — Chapter 1 only.",
+        "Short tasks after this (deposit cash / save for the future) point you at the $5,000 Family Savings goal; do them.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "clear-skies",
+      "name": "Clear Skies",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 15,
+      "mainOrder": 15,
+      "chapterOrder": 15,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Building a Life (story task) and Day Release both follow in some order; both must be done before Swamped.",
+        "Before Swamped: finish Ring the Bell! (Cal, Rusty Anchor) and sell any loot to Donnie while he still fences.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "building-a-life",
+      "name": "Building a Life",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 16,
+      "mainOrder": null,
+      "chapterOrder": null,
+      "type": "story-task",
+      "countsAsMain": false,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "notes": "Short story task, not counted in the 91 main missions. Guides disagree on whether it comes before or after Day Release; both are required before Swamped. Save files may be named after it.",
+      "best_way": [
+        "Short, quiet task at Jason's house; no fail state reported and no cash reward. Winning the assembly race does not matter.",
+        "Next: Day Release (order varies by guide). Before Swamped, finish Ring the Bell! and sell loot to Donnie.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "day-release",
+      "name": "Day Release",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 17,
+      "mainOrder": 16,
+      "chapterOrder": 16,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "notes": "Order vs. the Building a Life story task varies by guide; both must be done before Swamped.",
+      "best_way": [
+        "Grab Lucia's sunglasses on the yacht (one-time pickup).",
+        "A dress choice here is reported permanent — pick what you want to keep.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "swamped",
+      "name": "Swamped",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 18,
+      "mainOrder": 17,
+      "chapterOrder": 17,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "notes": "Ring the Bell! and selling to Donnie reportedly close before this mission.",
+      "best_way": [
+        "Before starting: Ring the Bell! done and loot sold to Donnie — both reportedly close here.",
+        "Pays about $1,000 (guides). Bank it toward Family Savings.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "don-gone",
+      "name": "Don Gone",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 19,
+      "mainOrder": 18,
+      "chapterOrder": 18,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "notes": "One-time pickups here: Donnie's H&L .38 revolver and sunglasses (guides).",
+      "best_way": [
+        "Take Donnie's H&L .38 revolver from his car and his sunglasses before the car is disposed of — one-time pickups.",
+        "After this only Recalibration stands before the Chapter 1 gate: do your Tourist Trap checklist now (see Warnings).",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "recalibration",
+      "name": "Recalibration",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 20,
+      "mainOrder": 19,
+      "chapterOrder": 19,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Last free-roam mission of Chapter 1. Before finishing it: manual save in its own slot, $5,000 in Family Savings, rest spent on weapons/clothes, Shirley's errands done, house emptied of collectibles.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "tourist-trap",
+      "name": "Tourist Trap",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 21,
+      "mainOrder": 20,
+      "chapterOrder": 20,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": "ch1-tourist-trap",
+      "missable": false,
+      "notes": "Chapter 1 point of no return. Runs back-to-back into Home Sweet Home and Discharge Time with no free roam.",
+      "best_way": [
+        "POINT OF NO RETURN. Do not start until the Chapter 1 checklist in Warnings is complete — pocket cash, checking, floor stash, house and cars are lost; only Family Savings (up to $5,000), weapons, clothes and relationship level carry over.",
+        "Tourist Trap → Home Sweet Home → Discharge Time run back-to-back with no free roam."
+      ]
+    },
+    {
+      "id": "home-sweet-home",
+      "name": "Home Sweet Home",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 22,
+      "mainOrder": 21,
+      "chapterOrder": 21,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Part of the back-to-back Chapter 1 finale run; no free roam before or after it.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "discharge-time",
+      "name": "Discharge Time",
+      "chapter": 1,
+      "chapterName": "Just Like Paradise",
+      "order": 23,
+      "mainOrder": 22,
+      "chapterOrder": 22,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Ends Chapter 1. Chapter 2 opens at the Starlet Motel in Port Gellhorn.",
+        "Chapter 1 prep: keep banking cash at ATMs and building Family Savings toward $5,000; do Shirley's errands when they appear; manual-save at chapter start/end (no mission replay)."
+      ]
+    },
+    {
+      "id": "whats-in-the-bag",
+      "name": "What’s in the Bag?",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 24,
+      "mainOrder": 23,
+      "chapterOrder": 1,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Chapter 2 is mostly Lucia. You need $900 for the motel early and $15,000 to leave at Checking Out — start saving from the beginning of the chapter.",
+        "Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "ambulance-chaser",
+      "name": "Ambulance Chaser",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 25,
+      "mainOrder": 24,
+      "chapterOrder": 2,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "just-moved-in",
+      "name": "Just Moved In",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 26,
+      "mainOrder": 25,
+      "chapterOrder": 3,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "girls-trip",
+      "name": "Girls’ Trip",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 27,
+      "mainOrder": 26,
+      "chapterOrder": 4,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "moses",
+      "name": "Moses",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 28,
+      "mainOrder": 27,
+      "chapterOrder": 5,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Unlocks Moses buying/registering untracked cars. Register cars you want to keep before Checking Out.",
+        "Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "daily-driver",
+      "name": "Daily Driver",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 29,
+      "mainOrder": 28,
+      "chapterOrder": 6,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "slam-dunk",
+      "name": "Slam Dunk",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 30,
+      "mainOrder": 29,
+      "chapterOrder": 7,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "breakfast-run",
+      "name": "Breakfast Run",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 31,
+      "mainOrder": 30,
+      "chapterOrder": 8,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Small hold-up mission; Jason rejoins Lucia around here. Bank earnings toward the $15,000 exit fund.",
+        "Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "coffee-break",
+      "name": "Coffee Break",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 32,
+      "mainOrder": 31,
+      "chapterOrder": 9,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "notes": "Free switching between Jason and Lucia reportedly opens here (some guides say Chapter 3).",
+      "best_way": [
+        "Free switching between Jason and Lucia reportedly opens here (hold Right on D-pad). Some guides place it in Chapter 3.",
+        "Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "afternoon-delight",
+      "name": "Afternoon Delight",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 33,
+      "mainOrder": 32,
+      "chapterOrder": 10,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "After this, Billy's optional jobs (Thrillbillies, Twist Wrist, Smash, Grab) are available and reportedly carry into Chapter 3.",
+        "Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "thrillbillies",
+      "name": "Thrillbillies",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 34,
+      "mainOrder": null,
+      "chapterOrder": null,
+      "type": "optional",
+      "countsAsMain": false,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "notes": "Optional story mission. Counted by some guides (93/94 totals), not in the 91 main count. Reportedly carries on into Chapter 3, so it is not lost at Checking Out.",
+      "best_way": [
+        "Optional story mission — not required for the main story; missing optional jobs reportedly does not block trophies or 100%.",
+        "Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "twist-wrist-smash-grab",
+      "name": "Twist Wrist, Smash, Grab",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 35,
+      "mainOrder": null,
+      "chapterOrder": null,
+      "type": "optional",
+      "countsAsMain": false,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "notes": "Optional story mission. Counted by some guides (93/94 totals), not in the 91 main count. Reportedly carries on into Chapter 3, so it is not lost at Checking Out.",
+      "best_way": [
+        "Optional story mission — not required for the main story; missing optional jobs reportedly does not block trophies or 100%.",
+        "Chapter 2 prep: save toward the $15,000 needed at Checking Out; register keeper cars with Moses; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "checking-out",
+      "name": "Checking Out",
+      "chapter": 2,
+      "chapterName": "Paradise Lost",
+      "order": 36,
+      "mainOrder": 33,
+      "chapterOrder": 11,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": "ch2-checking-out",
+      "missable": false,
+      "notes": "Chapter 2 point of no return. Needs $15,000 (Prepare for Vice City).",
+      "best_way": [
+        "POINT OF NO RETURN for Chapter 2: needs $15,000 (Prepare for Vice City), trigger is the motel-room bathroom door.",
+        "Before starting: manual save, motel collectibles grabbed, Lucia's necklace recovered from Linda if held, keeper cars registered with Moses."
+      ]
+    },
+    {
+      "id": "welcome-to-vice-city",
+      "name": "Welcome to Vice City",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 37,
+      "mainOrder": 34,
+      "chapterOrder": 1,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Chapter 3 base is Boobie's Bayside apartment — you lose it at The Cartel Heist, so do apartment-linked items (Del Rio garage laptop) during this chapter.",
+        "Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "dealers-choice",
+      "name": "Dealer’s Choice",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 38,
+      "mainOrder": 35,
+      "chapterOrder": 2,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "meet-the-heders",
+      "name": "Meet the Heders",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 39,
+      "mainOrder": 36,
+      "chapterOrder": 3,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Gives the Cut-Off Tool for Scoop containers.",
+        "Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "dubious-provenance",
+      "name": "Dubious Provenance",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 40,
+      "mainOrder": 37,
+      "chapterOrder": 4,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Choice reported: if you turn Halifax down, call him back before the chapter ends or his content is lost. Giving Halifax the statue in Caught Slipping is also flagged as a one-way choice.",
+        "Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "mami-knows-best",
+      "name": "Mami Knows Best",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 41,
+      "mainOrder": 38,
+      "chapterOrder": 5,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "south-leonida-real-estate",
+      "name": "South Leonida Real Estate",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 42,
+      "mainOrder": 39,
+      "chapterOrder": 6,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "notes": "Some guides list this as 'South Leonida Estate'.",
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "tyrone",
+      "name": "Tyrone",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 43,
+      "mainOrder": 40,
+      "chapterOrder": 7,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "here-kitty-kitty",
+      "name": "Here, Kitty Kitty",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 44,
+      "mainOrder": 41,
+      "chapterOrder": 8,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "kitty-litter-labs",
+      "name": "Kitty Litter Labs",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 45,
+      "mainOrder": null,
+      "chapterOrder": null,
+      "type": "optional",
+      "countsAsMain": false,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "notes": "Optional story mission, not in the 91 main count.",
+      "best_way": [
+        "Optional story mission — not required for the main story; missing optional jobs reportedly does not block trophies or 100%.",
+        "Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "car-service",
+      "name": "Car Service",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 46,
+      "mainOrder": 42,
+      "chapterOrder": 9,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "notes": "Some guides list this as 'Car Services'.",
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "top-billing",
+      "name": "Top Billing",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 47,
+      "mainOrder": 43,
+      "chapterOrder": 10,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "boobie-time",
+      "name": "Boobie Time",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 48,
+      "mainOrder": 44,
+      "chapterOrder": 11,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "first-impressions",
+      "name": "First Impressions",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 49,
+      "mainOrder": 45,
+      "chapterOrder": 12,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "caught-slipping",
+      "name": "Caught Slipping",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 50,
+      "mainOrder": 46,
+      "chapterOrder": 13,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "crosstown-traffic",
+      "name": "Crosstown Traffic",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 51,
+      "mainOrder": 47,
+      "chapterOrder": 14,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "credit-check",
+      "name": "Credit Check",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 52,
+      "mainOrder": 48,
+      "chapterOrder": 15,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "clonin-keys-makin-gs",
+      "name": "Clonin’ Keys, Makin’ Gs",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 53,
+      "mainOrder": 49,
+      "chapterOrder": 16,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "notes": "Some guides list this as 'Steal the Zorrusso for Randy'.",
+      "best_way": [
+        "Gives the Key Cloner and Randy's Wish List. Some guides call this mission Steal the Zorrusso for Randy.",
+        "Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "sinfrontera-national-bank",
+      "name": "Sinfrontera National Bank",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 54,
+      "mainOrder": 50,
+      "chapterOrder": 17,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "security-expert",
+      "name": "Security Expert",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 55,
+      "mainOrder": 51,
+      "chapterOrder": 18,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "ride-or-die",
+      "name": "Ride or Die",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 56,
+      "mainOrder": 52,
+      "chapterOrder": 19,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "company-property",
+      "name": "Company Property",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 57,
+      "mainOrder": 53,
+      "chapterOrder": 20,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "the-missing-link",
+      "name": "The Missing Link",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 58,
+      "mainOrder": 54,
+      "chapterOrder": 21,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Grab Monty's 1992 Pistol in the photo room (unique gun).",
+        "Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "safe-word",
+      "name": "Safe Word",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 59,
+      "mainOrder": 55,
+      "chapterOrder": 22,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Gil's Kalinga .50 plus $1,500 are in the practice safe — do not quit the practice early.",
+        "Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "cooties",
+      "name": "Cooties",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 60,
+      "mainOrder": 56,
+      "chapterOrder": 23,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "bricked-up",
+      "name": "Bricked Up",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 61,
+      "mainOrder": 57,
+      "chapterOrder": 24,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Grab the red bag in the first room for $3,500.",
+        "Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "hidden-charges",
+      "name": "Hidden Charges",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 62,
+      "mainOrder": 58,
+      "chapterOrder": 25,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 3 prep: do timed side jobs (Race Against Yago) when they appear; claim the Del Rio garage during this chapter; manual-save at chapter start/end."
+      ]
+    },
+    {
+      "id": "the-cartel-heist",
+      "name": "The Cartel Heist",
+      "chapter": 3,
+      "chapterName": "Tits, Ass, Drug Money",
+      "order": 63,
+      "mainOrder": 59,
+      "chapterOrder": 26,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": "ch3-cartel-heist",
+      "missable": false,
+      "notes": "Last Chapter 3 mission; treated as the chapter gate. Dec 8, 2026 patch fixed a progression bug here.",
+      "best_way": [
+        "CHAPTER GATE: last Chapter 3 mission; Boobie's apartment and Chapter 3 missables lock after it. Manual save first.",
+        "Make sure the game is updated — the Dec 8, 2026 patch fixed explosive bags going missing from the van after dying.",
+        "Before starting: Del Rio garage claimed, Race Against Yago done, unique guns collected (see Warnings)."
+      ]
+    },
+    {
+      "id": "ocean-beach",
+      "name": "Ocean Beach",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 64,
+      "mainOrder": 60,
+      "chapterOrder": 1,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Chapter 4 base is the Y Hotel suite. If you have not claimed the Del Rio garage yet, some guides say this move-out is the last chance — check now.",
+        "Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "another-life",
+      "name": "Another Life",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 65,
+      "mainOrder": 61,
+      "chapterOrder": 2,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "company-cars",
+      "name": "Company Cars",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 66,
+      "mainOrder": 62,
+      "chapterOrder": 3,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "lawyer-up",
+      "name": "Lawyer Up",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 67,
+      "mainOrder": 63,
+      "chapterOrder": 4,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "party-hard",
+      "name": "Party Hard",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 68,
+      "mainOrder": 64,
+      "chapterOrder": 5,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "heavy-lifting",
+      "name": "Heavy Lifting",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 69,
+      "mainOrder": 65,
+      "chapterOrder": 6,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "photo-shoot",
+      "name": "Photo/Shoot",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 70,
+      "mainOrder": 66,
+      "chapterOrder": 7,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "making-gainz",
+      "name": "Making Gainz",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 71,
+      "mainOrder": 67,
+      "chapterOrder": 8,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": "ch4-making-gainz",
+      "missable": false,
+      "notes": "Starts a long stretch where Jason and Lucia cannot free-roam together, until VCIA Takedown.",
+      "best_way": [
+        "SOFT GATE: starts ~15 missions where Jason and Lucia cannot free-roam together (until VCIA Takedown). Finish paired activities first; manual save before it.",
+        "Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "watch-it",
+      "name": "Watch It",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 72,
+      "mainOrder": 68,
+      "chapterOrder": 9,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "cash-injections",
+      "name": "Cash Injections",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 73,
+      "mainOrder": 69,
+      "chapterOrder": 10,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "amateur-hour",
+      "name": "Amateur Hour",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 74,
+      "mainOrder": 70,
+      "chapterOrder": 11,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "dirty-work",
+      "name": "Dirty Work",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 75,
+      "mainOrder": 71,
+      "chapterOrder": 12,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "too-much-baggage",
+      "name": "Too Much Baggage",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 76,
+      "mainOrder": 72,
+      "chapterOrder": 13,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "adventures-in-babysitting",
+      "name": "Adventures in Babysitting",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 77,
+      "mainOrder": 73,
+      "chapterOrder": 14,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "fresh-evidence",
+      "name": "Fresh Evidence",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 78,
+      "mainOrder": 74,
+      "chapterOrder": 15,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "power-play",
+      "name": "Power Play",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 79,
+      "mainOrder": 75,
+      "chapterOrder": 16,
+      "type": "main",
+      "countsAsMain": true,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "notes": "Bad Driver! (optional) is lost once this starts. Dec 8, 2026 patch fixed a progression bug here.",
+      "best_way": [
+        "Bad Driver! (Andrea's Felipe job) is lost once this starts — finish it first; spare Felipe for his gift.",
+        "Dec 8, 2026 patch fixed objective photos/whiteboard progression here.",
+        "Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "childs-play",
+      "name": "Child’s Play",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 80,
+      "mainOrder": 76,
+      "chapterOrder": 17,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "headliners",
+      "name": "Headliners",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 81,
+      "mainOrder": 77,
+      "chapterOrder": 18,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "close-surveillance",
+      "name": "Close Surveillance",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 82,
+      "mainOrder": 78,
+      "chapterOrder": 19,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "delivery-method",
+      "name": "Delivery Method",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 83,
+      "mainOrder": 79,
+      "chapterOrder": 20,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "team-building",
+      "name": "Team Building",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 84,
+      "mainOrder": 80,
+      "chapterOrder": 21,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "fully-catered",
+      "name": "Fully Catered",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 85,
+      "mainOrder": 81,
+      "chapterOrder": 22,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "notes": "Dec 8, 2026 patch fixed it appearing twice / crashing on completion.",
+      "best_way": [
+        "Dec 8, 2026 patch fixed this appearing twice and crashing on completion — update before playing it.",
+        "Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "vcia-takedown",
+      "name": "VCIA Takedown",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 86,
+      "mainOrder": 82,
+      "chapterOrder": 23,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Pick up Francisco's LMG-6 before getting into the getaway van.",
+        "Finish Kordell's Three Plate Club before this heist starts.",
+        "After this, do NOT pick up the note at the Y Hotel front desk until your Sunset checklist is done.",
+        "Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 87,
+      "mainOrder": 83,
+      "chapterOrder": 24,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": "ch4-sunset",
+      "missable": false,
+      "notes": "Chapter 4 point of no return, triggered by the note at the Y Hotel front desk after VCIA Takedown.",
+      "best_way": [
+        "POINT OF NO RETURN: triggered by the note at the Y Hotel front desk after VCIA Takedown. Long no-free-roam run into Chapter 5 follows.",
+        "Before collecting the note: manual save, side activities finished, money moved to Family Savings and some cash carried (checking reportedly freezes going into Chapter 5)."
+      ]
+    },
+    {
+      "id": "starting-from-zero",
+      "name": "Starting From Zero",
+      "chapter": 4,
+      "chapterName": "Vice City, Baby",
+      "order": 88,
+      "mainOrder": 84,
+      "chapterOrder": 25,
+      "type": "main",
+      "countsAsMain": true,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Last Chapter 4 mission, part of the post-Sunset run — no free roam to prepare in.",
+        "Chapter 4 prep: finish Bad Driver! before Power Play and timed jobs when they appear; manual-save before Making Gainz and after VCIA Takedown."
+      ]
+    },
+    {
+      "id": "bird-in-the-hand",
+      "name": "Bird in the Hand",
+      "chapter": 5,
+      "chapterName": "Top of the World, Ma",
+      "order": 89,
+      "mainOrder": 85,
+      "chapterOrder": 1,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 5 prep: settle money and side content before Protective Custody; keep a never-overwrite save before the finale run."
+      ]
+    },
+    {
+      "id": "taking-liberties",
+      "name": "Taking Liberties",
+      "chapter": 5,
+      "chapterName": "Top of the World, Ma",
+      "order": 90,
+      "mainOrder": 86,
+      "chapterOrder": 2,
+      "type": "main",
+      "countsAsMain": true,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 5 prep: settle money and side content before Protective Custody; keep a never-overwrite save before the finale run."
+      ]
+    },
+    {
+      "id": "vc-baby",
+      "name": "VC Baby",
+      "chapter": 5,
+      "chapterName": "Top of the World, Ma",
+      "order": 91,
+      "mainOrder": 87,
+      "chapterOrder": 3,
+      "type": "main",
+      "countsAsMain": true,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 5 prep: settle money and side content before Protective Custody; keep a never-overwrite save before the finale run."
+      ]
+    },
+    {
+      "id": "doggie-bag",
+      "name": "Doggie Bag",
+      "chapter": 5,
+      "chapterName": "Top of the World, Ma",
+      "order": 92,
+      "mainOrder": 88,
+      "chapterOrder": 4,
+      "type": "main",
+      "countsAsMain": true,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 5 prep: settle money and side content before Protective Custody; keep a never-overwrite save before the finale run."
+      ]
+    },
+    {
+      "id": "operation-savage-glory",
+      "name": "Operation Savage Glory",
+      "chapter": 5,
+      "chapterName": "Top of the World, Ma",
+      "order": 93,
+      "mainOrder": 89,
+      "chapterOrder": 5,
+      "type": "main",
+      "countsAsMain": true,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "No mission-specific best-way tip is reliably sourced yet — general prep applies: Chapter 5 prep: settle money and side content before Protective Custody; keep a never-overwrite save before the finale run."
+      ]
+    },
+    {
+      "id": "protective-custody",
+      "name": "Protective Custody",
+      "chapter": 5,
+      "chapterName": "Top of the World, Ma",
+      "order": 94,
+      "mainOrder": 90,
+      "chapterOrder": 6,
+      "type": "main",
+      "countsAsMain": true,
+      "character": "Jason & Lucia",
+      "gate": "ch5-finale",
+      "missable": false,
+      "notes": "Starts the finale run: plays back-to-back with the final mission, no free roam between. Some guides instead name a short task, Unfinished Business, just before it as the gate.",
+      "best_way": [
+        "FINALE GATE: choosing Proceed / signing at Abe's office plays back-to-back with the final mission, no free roam between. Postpone lets you wait.",
+        "Before Proceed: manual save in a slot you never overwrite, Abe's $150,000 fee paid via BuckMe, money in Family Savings, side content settled. Some guides name the short task Unfinished Business just before this as the gate — save before both."
+      ]
+    },
+    {
+      "id": "the-end-of-the-road",
+      "name": "The End of the Road",
+      "chapter": 5,
+      "chapterName": "Top of the World, Ma",
+      "order": 95,
+      "mainOrder": 91,
+      "chapterOrder": 7,
+      "type": "main",
+      "countsAsMain": true,
+      "character": null,
+      "gate": null,
+      "missable": false,
+      "best_way": [
+        "Final mission. Guides say after the credits you return to free roam just before the finale, so side content remains available.",
+        "Chapter 5 prep: settle money and side content before Protective Custody; keep a never-overwrite save before the finale run."
+      ]
+    }
+  ],
+  "bestWayBasis": "best_way entries combine sourced mechanical tips for gate/heist/missable missions with honest general chapter prep where no mission-specific tip is reliably sourced. Entries that say so are general prep, not invented mission detail. See SOURCES.md."
+}
